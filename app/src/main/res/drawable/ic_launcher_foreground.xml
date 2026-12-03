@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícono: hoja de agenda con palomita (azul marino, blanco y dorado) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Hoja -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,32h32a6,6 0,0 1,6 6v32a6,6 0,0 1,-6 6h-32a6,6 0,0 1,-6 -6v-32a6,6 0,0 1,6 -6z" />
+    <!-- Franja superior dorada -->
+    <path
+        android:fillColor="#C9A227"
+        android:pathData="M32,44v-6a6,6 0,0 1,6 -6h32a6,6 0,0 1,6 6v6z" />
+    <!-- Argollas -->
+    <path
+        android:fillColor="#E8EDF3"
+        android:pathData="M42,27h4v10h-4z M62,27h4v10h-4z" />
+    <!-- Palomita -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#4F46E5"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M43,59l7,7l15,-15" />
+</vector>
